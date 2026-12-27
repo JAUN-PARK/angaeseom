@@ -30,7 +30,7 @@
 <link rel="apple-touch-icon" href="icon-180.png">
 <link rel="icon" type="image/png" href="icon-180.png">
 <link rel="manifest" href="manifest.webmanifest">
-<meta name="foglamp-release" content="844374d1711e61fb47d0">
+<meta name="foglamp-release" content="29e9757aee7425562584">
 <script>window.__fogLaunch = (function launcher(pinned) {
   async function check() {
     if (!/^https?:$/.test(location.protocol) || window.__noboot || navigator.onLine === false) return pinned;
@@ -99,7 +99,7 @@
     window.addEventListener('online', retry);
     screen.append(button);
   };
-})({"id":"844374d1711e61fb47d0","sha256":"844374d1711e61fb47d00ba8f21c528406acd2924db7f5d7afc08824b9f6fafc"});</script>
+})({"id":"29e9757aee7425562584","sha256":"29e9757aee74255625843a97ef454a8bde83d03b6e4edabe05a81b58ae49bc82"});</script>
 <script>
 // 먼 곳의 글꼴을 기다리느라 첫 화면이 멎지 않도록 한다. 파일로 열어도 기기 글꼴로 바로 시작한다.
 if (location.protocol === 'https:' && navigator.onLine !== false) {
@@ -138,7 +138,7 @@ function to(v){if(v>at){at=v;bar.style.transform='scaleX('+v+')'}}
 var po=null;try{po=new PerformanceObserver(function(l){l.getEntries().forEach(function(e){if(/\.js(\?|$)/.test(e.name))n++});to(0.08+0.62*Math.min(1,n/260))});po.observe({type:'resource',buffered:true})}catch(e){}
 document.addEventListener('DOMContentLoaded',function(){dom=true;to(0.76)});
 function end(){if(done)return;done=true;to(1);clearInterval(turn);clearInterval(tick);if(po)po.disconnect();setTimeout(function(){el.classList.add('out');setTimeout(function(){el.remove()},400)},260)}
-var tick=setInterval(function(){var age=Date.now()-t0;if(el.hasAttribute('data-loading')){t0=Date.now();return}if(document.querySelector('.gfxcover,.mn-relay,.mn-pier')||age>25000||(dom&&window.__noboot))return end();var v=document.querySelector('.titlescreen');if(!v){if(dom&&document.body.classList.contains('playing'))end();return}to(0.86);
+var tick=setInterval(function(){var age=Date.now()-t0;if(el.hasAttribute('data-loading')){t0=Date.now();return}if(document.querySelector('.gfxcover,.mn-relay,.mn-pier,.sp-letter')||age>25000||(dom&&window.__noboot))return end();var v=document.querySelector('.titlescreen');if(!v){if(dom&&document.body.classList.contains('playing'))end();return}to(0.86);
 var pics=[].slice.call(v.querySelectorAll('img.hi')),got=pics.filter(function(i){return i.complete}).length;if(pics.length)to(0.86+0.1*got/pics.length);if((got===pics.length&&!v.classList.contains('dim'))||(dom&&age>12000))end()},120);
 })();
 </script>
